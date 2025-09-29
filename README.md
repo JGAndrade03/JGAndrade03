@@ -31,12 +31,12 @@ Bienvenido a mi repositorio personal. Aquí encontrarás una colección de mis p
 
 ### 🚀 [Nombre del Proyecto 1](https://github.com/tuusuario/repositorio-proyecto1)
 > Breve descripción del proyecto. ¿Qué hace? ¿Para qué sirve? ¿Qué tecnologías usaste?
+>
+> Es un proyecto de primer parcial de POO de mi universidad, es un sistema que registra el uso de espacios de la universidad como Laboratorios, Canchas y Aulas
 
-- 🛠 Tecnologías: `React`, `Node.js`, `MongoDB`
-- 📸 Captura de pantalla:  
-- 📌 Estado: ✅ Completado / 🔧 En desarrollo
+- 🛠 Tecnologías: `Java`, 
+- 📌 Estado: ✅ Completado
 
----
 
 ### 📱 [Proyecto de Programación Orientada a Objetos Primer Parcial]([https://github.com/JGAndrade03/repositorio-proyecto2](https://github.com/JGAndrade03/POO9_1P_Gualotuna_Rivas_Herrera))
 
